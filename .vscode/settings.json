@@ -1,0 +1,15 @@
+// {
+//     "python.defaultInterpreterPath": "${workspaceFolder}/lab_2_1_basics/venv/bin/python",
+//     "python.terminal.activateEnvInSelectedTerminal": true,
+//     "python.analysis.extraPaths": [
+//         "${workspaceFolder}/lab_2_1_basics"
+//     ]
+// }
+
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/lab_2_2_smoke_test/venv/bin/python",
+    "python.terminal.activateEnvInSelectedTerminal": true,
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/lab_2_2_smoke_test"
+    ]
+}
